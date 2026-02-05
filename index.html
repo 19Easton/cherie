@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cherie 🤎</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔐 LOCK SCREEN -->
+<div id="lockScreen">
+  <h2>🤎 For You, Cherie 🤎</h2>
+  <input type="password" id="password" placeholder="Enter your name">
+  <button onclick="unlock()">Enter</button>
+</div>
+
+<!-- 💖 MAIN SITE -->
+<div id="site" class="hidden">
+
+  <!-- 🎶 MUSIC -->
+  <audio id="music" src="icole.mp3" loop></audio>
+
+  <h1>My Favorite Story Is Us 🤎</h1>
+  <button onclick="playMusic()">▶ Play Our Song</button>
+
+  <!-- 💌 LETTER -->
+  <div class="envelope" onclick="openLetter()">💌 Click to open my letter</div>
+
+  <div id="letter" class="hidden">
+    <p class="poem">
+      You are my calm in loud days,<br>
+      My warmth in quiet nights.
+    </p>
+    <p class="poem">
+      If love had a name,<br>
+      it would sound like yours.
+    </p>
+    <p><strong>— Always yours 🤎</strong></p>
+  </div>
+
+  <!-- 📸 GALLERY -->
+  <h2>Our Memories 📸</h2>
+  <div class="gallery">
+    <img src="photos/photo1.jpg">
+    <img src="photos/photo2.jpg">
+    <img src="photos/photo3.jpg">
+    <img src="photos/photo4.jpg">
+  </div>
+
+  <!-- 🎞️ GIF -->
+  <h2>Us in One Vibe 🥰</h2>
+  <img src="love.gif" class="love-gif">
+
+  <!-- 💘 VALENTINE -->
+  <div class="valentine-box">
+    <button class="valentine-btn" onclick="valentine()">
+      Will you be my Valentine? 💗
+    </button>
+  </div>
+
+  <div id="valentineAnswer" class="hidden">
+    <h1>🥹💗 YESSS 💗🥹</h1>
+    <p>You just made me the happiest person alive.</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
